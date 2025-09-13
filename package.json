@@ -97,7 +97,7 @@
         "typescript": "2.7.2",
         "uglifyjs-webpack-plugin": "1.2.3",
         "webpack": "4.1.1",
-        "webpack-cli": "2.0.12",
+        "webpack-cli": "6.0.1",
         "webpack-config-utils": "2.3.0",
         "worker-loader": "1.1.1"
     }
